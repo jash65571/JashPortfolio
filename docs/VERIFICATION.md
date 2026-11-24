@@ -27,7 +27,7 @@ The automated result is scoped to these pages, sizes, and rules. It is not a cer
 - The homepage system-layer controls change the selected layer and explanatory text.
 - Mobile navigation opens, closes with Escape, and closes after following a section link.
 - Project search matches technology text. Combining a search with an incompatible category shows the empty state. Reset restores all ten projects.
-- Copy email places `jash.code8@gmail.com` on the browser clipboard and announces success.
+- Copy email places `pateljash.6898@gmail.com` on the browser clipboard and announces success.
 - The ONE FAVOR excerpt completes all three boards. Undo restores the previous holding; restart resets the move count. Hints work after a detour and return a shortest solution from the current state.
 - Resume and project links use the repository's GitHub Pages base path.
 
@@ -40,3 +40,12 @@ Five Node tests pass: expected shortest solutions, invalid-move immutability, th
 The delivered pages are static HTML. Scripts are small, fonts are local, screenshots have dimensions, and lower-page images are lazy loaded. No third-party runtime scripts or APIs are required by the portfolio.
 
 No Lighthouse score or real-user Core Web Vitals result is claimed. The GitHub Actions quality workflow reruns the build, structural checks, and rule tests on pushes and pull requests, and checks that generated files match their source.
+
+## November 24, 2026 update
+
+- Added TIME HEIST to selected work, the project index, the web resume, and a new case study using a live-site screenshot.
+- Added TryApplyNow’s live domain and separated the current job board from its earlier platform case study.
+- Replaced the resume PDF with the exact newly supplied file and synced the web resume’s summary, experience, skills, education, and email.
+- Removed the older ABC percentage claims from the portfolio to match the latest resume.
+- Build and structural checks pass for all 13 pages; all five existing game tests pass.
+- Reviewed the new case study in the browser and checked the email-copy confirmation. The current GitHub quality workflow checks contrast and layout on desktop, tablet, and mobile.

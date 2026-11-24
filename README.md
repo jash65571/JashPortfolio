@@ -7,9 +7,9 @@ A custom portfolio for production systems, full-stack products, and practical en
 ## What's here
 
 - A recruiter-focused homepage featuring TASKONO, a live set of 20 browser tools, client work, and interactive system layers.
-- Eight complete case studies: ABC Imaging, TASKONO, Careview Specialty Pharmacy, SpareMeet, ReplyProof, ONE FAVOR, Network Discovery, and TryApplyNow.
-- A searchable project index with twelve selected projects, including Manuscript Reviewer.
-- A readable, printable resume and the original downloadable resume PDF.
+- Nine complete case studies: ABC Imaging, TASKONO, Careview Specialty Pharmacy, SpareMeet, ReplyProof, ONE FAVOR, Network Discovery, TryApplyNow, and TIME HEIST.
+- A searchable project index with thirteen selected projects, including TIME HEIST and Manuscript Reviewer.
+- A readable, printable resume and the latest supplied downloadable resume PDF.
 - Three playable ONE FAVOR starter boards, with current-state hints, undo, restart, and keyboard controls.
 - Direct email, email-copy, LinkedIn, and GitHub contact paths.
 - Mobile navigation, reduced-motion support, semantic HTML, metadata, social card, sitemap, and a custom 404 page.

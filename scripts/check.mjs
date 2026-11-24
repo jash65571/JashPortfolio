@@ -15,8 +15,10 @@ for(const file of pages){
   if(/lorem ipsum|coming soon|your name|your email|href="#"/i.test(html))issues.push(`${file}: placeholder content`);
   const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   if(new Set(ids).size!==ids.length)issues.push(`${file}: duplicate IDs`);
-  const refs=[...html.matchAll(/(?:href|src)="([^"]+)"/g),...html.matchAll(/property="og:image" content="([^"]+)"/g)].map(m=>m[1].replace('https://jash65571.github.io',''));
-  for(const ref of refs){
+  const refs=[...html.matchAll(/(?:href|src)="([^"]+)"/g),...html.matchAll(/property="og:image" content="([^"]+)"/g)].map(m=>m[1]);
+  for(const rawRef of refs){
+    // Another project on the same Pages host is an external website.
+    const ref=rawRef.startsWith('https://jash65571.github.io'+base)?rawRef.replace('https://jash65571.github.io',''):rawRef;
     if(ref.startsWith('http')||ref.startsWith('mailto:'))continue;
     const [refPath,hash]=ref.split('#');
     const path=refPath.split('?')[0];
