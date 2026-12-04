@@ -9,7 +9,7 @@ A custom portfolio for production systems, full-stack products, and practical en
 - A recruiter-focused homepage with a JobNexa preview, TASKONO’s 20 live browser tools, client work, and interactive system layers.
 - Ten project write-ups: ABC Imaging, TASKONO, Careview Specialty Pharmacy, SpareMeet, ReplyProof, ONE FAVOR, Network Discovery, TryApplyNow, TIME HEIST, and JobNexa.
 - A searchable index with fourteen projects, including Manuscript Reviewer.
-- A readable, printable resume and the latest supplied downloadable resume PDF.
+- A readable, printable resume and a downloadable PDF with public contact details only.
 - Three playable ONE FAVOR starter boards, with current-state hints, undo, restart, and keyboard controls.
 - Direct email, email-copy, LinkedIn, and GitHub contact paths.
 - Mobile navigation, reduced-motion support, semantic HTML, metadata, social card, sitemap, and a custom 404 page.
@@ -36,7 +36,7 @@ Requires Node 22 or newer. There are no npm dependencies to install. Open the lo
 - `assets/site.css`: visual system and responsive layouts.
 - `assets/site.js`: navigation, system layers, search, copy, and print controls.
 - `assets/game.mjs` and `assets/puzzle.js`: the portfolio puzzle demo.
-- `assets/Jash-Patel-Resume.pdf`: original resume supplied by Jash.
+- `assets/Jash-Patel-Resume.pdf`: public copy of the latest resume supplied by Jash.
 
 Run `npm run build` after editing source templates or content. Commit both the sources and generated pages.
 

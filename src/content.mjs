@@ -6,6 +6,18 @@ export const person = {
   location: 'Jersey City, NJ',
 };
 
+export const resume = {
+  summary: 'Software engineer with 5+ years of experience building and supporting production web apps, APIs, and automation tools. Built REST APIs for order workflows and shared frontend components used across three game features. At ZT Systems, built Python tools that saved more than 10 hours of manual work each week.',
+  skills: [
+    ['Languages', 'Python, PHP, Java, JavaScript, TypeScript, SQL, Bash, HTML5, CSS3, Go'],
+    ['Frontend', 'React.js, Next.js, Vue.js, Angular / AngularJS, Tailwind CSS, jQuery, React Query, web accessibility, responsive design'],
+    ['Backend & APIs', 'Laravel, Node.js, REST APIs, GraphQL, FedEx APIs, PDFlib'],
+    ['Databases', 'PostgreSQL, MySQL, MariaDB, Redis, query optimization and indexing'],
+    ['Cloud & DevOps', 'AWS, Docker, Jenkins, GitLab CI/CD, Octopus Deploy, Linux'],
+    ['Systems & Tools', 'Git, Jira, Tkinter, VMware, PXE boot, DHCP, Excel automation, Figma'],
+  ],
+};
+
 export const experience = [
   {
     "company": "ABC Imaging",
