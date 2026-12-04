@@ -278,6 +278,22 @@ export const projects = [
       }
     ]
   },
+  {
+    slug: 'jobnexa', number: '10', title: 'JobNexa', subtitle: 'Swipe through jobs. Apply on your terms.', category: 'Independent product', status: 'Will be live soon', year: '2026',
+    intro: 'A swipe-based job search app for finding roles, saving good matches, and reviewing applications before you send them.',
+    role: 'Creator · Product and full-stack development', tech: ['Astro', 'TypeScript', 'Cloudflare Workers', 'D1', 'R2'],
+    lead: 'Finding the right job and filling out the same form are two different problems.',
+    problem: 'Job seekers jump between listings, résumé files, and application forms. I’m building one place to sort through roles and prepare the details needed to apply.',
+    sections: [
+      { title: 'Start with a profile you can check.', body: 'Upload a résumé to start a profile, then review what was pulled from it. Fields that can’t be read stay blank instead of being guessed.' },
+      { title: 'Make job discovery quick.', body: 'Browse one card at a time, filter the listings, and save or skip roles as you go. Saved jobs stay with your account so you can come back later.' },
+      { title: 'Keep review separate from submission.', body: 'See the résumé and answers before you apply. A draft is not a submission, and a status only says submitted when the employer confirms it.' },
+    ],
+    metrics: [],
+    takeaway: 'Swiping should make it easier to find a role, without taking control of the application away from the person sending it.',
+    note: 'JobNexa is in development and is not open to the public yet.',
+    links: [],
+  },
 ];
 
 export const otherProjects = [
